@@ -12,4 +12,8 @@ void loop() {
     Serial.print("Recv: ");
     Serial.println(ch);
   }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> ffe58ed29c29ae52ea7512ee977b7620bd815dde
