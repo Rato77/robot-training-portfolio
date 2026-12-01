@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "author": "第七组·赛道 B",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-resistor", "id": "r_lf", "top": 40, "left": 420, "attrs": { "value": "220" } },
+    { "type": "wokwi-led", "id": "led_lf", "top": 40, "left": 500, "attrs": { "color": "green" } },
+    { "type": "wokwi-resistor", "id": "r_lb", "top": 110, "left": 420, "attrs": { "value": "220" } },
+    { "type": "wokwi-led", "id": "led_lb", "top": 110, "left": 500, "attrs": { "color": "red" } },
+    { "type": "wokwi-resistor", "id": "r_rf", "top": 180, "left": 420, "attrs": { "value": "220" } },
+    { "type": "wokwi-led", "id": "led_rf", "top": 180, "left": 500, "attrs": { "color": "green" } },
+    { "type": "wokwi-resistor", "id": "r_rb", "top": 250, "left": 420, "attrs": { "value": "220" } },
+    { "type": "wokwi-led", "id": "led_rb", "top": 250, "left": 500, "attrs": { "color": "red" } },
+    { "type": "wokwi-resistor", "id": "r_run", "top": 320, "left": 420, "attrs": { "value": "220" } },
+    { "type": "wokwi-led", "id": "led_run", "top": 320, "left": 500, "attrs": { "color": "blue" } }
+  ],
+  "connections": [
+    ["esp:GPIO14", "r_lf:1", ["green"]],
+    ["r_lf:2", "led_lf:anode", ["green"]],
+    ["led_lf:cathode", "esp:GND.2", ["black"]],
+    ["esp:GPIO27", "r_lb:1", ["orange"]],
+    ["r_lb:2", "led_lb:anode", ["orange"]],
+    ["led_lb:cathode", "esp:GND.2", ["black"]],
+    ["esp:GPIO25", "r_rf:1", ["blue"]],
+    ["r_rf:2", "led_rf:anode", ["blue"]],
+    ["led_rf:cathode", "esp:GND.2", ["black"]],
+    ["esp:GPIO33", "r_rb:1", ["purple"]],
+    ["r_rb:2", "led_rb:anode", ["purple"]],
+    ["led_rb:cathode", "esp:GND.2", ["black"]],
+    ["esp:GPIO2", "r_run:1", ["yellow"]],
+    ["r_run:2", "led_run:anode", ["yellow"]],
+    ["led_run:cathode", "esp:GND.2", ["black"]]
+  ]
+}
